@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>2f76a21f-e76b-4b56-89f6-62b7c3f45f3a</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>Töö_3_3.py</StartupFile>
+    <StartupFile>Töö_3_3_hineline_lisa.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -28,6 +28,7 @@
     <Compile Include="töö11.py" />
     <Compile Include="Töö_1_3.py" />
     <Compile Include="Töö_3_3.py" />
+    <Compile Include="Töö_3_3_hineline_lisa.py" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
   <!-- Uncomment the CoreCompile target to enable the Build command in
